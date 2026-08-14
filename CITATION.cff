@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+title: "MVAA-UniSeg: MICCAI 2026 MVAA challenge solution"
+message: "If you use this software, please cite the paper below."
+type: software
+authors:
+  - family-names: Wu
+    given-names: Han
+    affiliation: "ShanghaiTech University; Lingang Laboratory"
+  - family-names: Shen
+    given-names: Dinggang
+    affiliation: "ShanghaiTech University; Shanghai United Imaging Intelligence; Shanghai Clinical Research and Trial Center"
+repository-code: "https://github.com/Fitz-Fitz/MVAA-UniSeg"
+license: Apache-2.0
+keywords:
+  - mitral valve segmentation
+  - universal medical image segmentation
+  - cross-modal learning
+  - semi-supervised learning
+  - MICCAI challenge
+preferred-citation:
+  type: conference-paper
+  title: "MVAA-UniSeg: A Query-Conditioned Universal Model with Modality-Specific Experts for Mitral Valve Segmentation"
+  authors:
+    - family-names: Wu
+      given-names: Han
+    - family-names: Shen
+      given-names: Dinggang
+  collection-title: "Proceedings of the 1st MICCAI Workshop on Medical World Models (MWM4MICCAI)"
+  year: 2026
+  url: "https://openreview.net/forum?id=k7LkfRfUpR"

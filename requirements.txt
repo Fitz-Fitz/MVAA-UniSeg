@@ -1,0 +1,22 @@
+# Exact environment used for training.
+#
+# PyTorch is NOT listed here. We ran torch 2.3.1 + cu121 (prebuilt sm_70 kernels for the V100
+# evaluation GPU). If you install PyTorch yourself, pin 2.3.1+cu121 and do not let any package
+# below pull a different build -- a different CUDA arch set will break V100 inference.
+#
+# numpy must stay on the 1.x line and must be installed LAST, so that no dependency resolution
+# bumps it to 2.x.
+
+nnunetv2==2.7.0
+dynamic-network-architectures==0.4.3
+acvl-utils==0.2.6
+batchgenerators==0.25.1
+batchgeneratorsv2==0.3.2
+segmentation-models-pytorch==0.3.3
+timm==0.9.2
+connected-components-3d==3.24.0
+SimpleITK==2.4.0
+nibabel==5.3.2
+scipy==1.14.1
+scikit-image==0.24.0
+numpy==1.26.3

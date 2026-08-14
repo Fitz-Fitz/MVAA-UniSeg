@@ -1,0 +1,94 @@
+MVAA-UniSeg
+Copyright 2026 The MVAA-UniSeg Authors
+
+This product includes software developed for the MICCAI 2026 MVAA challenge
+(1st MICCAI Workshop on Medical World Models, MWM4MICCAI 2026).
+
+Licensed under the Apache License, Version 2.0 (the "License"); you may not use
+these files except in compliance with the License. You may obtain a copy of the
+License at
+
+    http://www.apache.org/licenses/LICENSE-2.0
+
+--------------------------------------------------------------------------------
+Third-party attributions
+--------------------------------------------------------------------------------
+
+This product contains, or is derived from, software from the following projects.
+See THIRD_PARTY.md for the full component table, licence identifiers, and the
+obligations that attach to redistribution.
+
+1. pytorch-image-models ("timm")
+   Copyright Ross Wightman. Licensed under the Apache License, Version 2.0.
+   The files
+
+       02_T3_frame_expert/dinov3_arch/dinov3_vit.py
+
+   contain a self-contained transcription of the DINOv3 ViT-B/16 forward path
+   from timm 1.0.27 (timm.models.eva and timm.layers.pos_embed_sincos),
+   restricted to that single configuration path. THESE FILES HAVE BEEN MODIFIED
+   with respect to the timm originals: the code was reduced to one config path,
+   made importable with torch alone (no timm dependency), and adapted to expose
+   an NCHW intermediate-feature tap for a DPT decoder. The reasons and the exact
+   scope of the transcription are documented in the files' own docstrings.
+
+2. DINOv2 (facebookresearch/dinov2)
+   Copyright (c) Meta Platforms, Inc. and affiliates. Licensed under the Apache
+   License, Version 2.0. The self-distillation loss and masking modules in
+
+       02_T3_frame_expert/dinov3_arch/dino_ssl/
+         dino_clstoken_loss.py, dino_head.py, ibot_patch_loss.py,
+         koleo_loss.py, masking.py
+
+   are taken from the DINOv2 reference implementation and retain their original
+   Meta copyright headers. A verbatim copy of the upstream Apache-2.0 licence
+   text is included alongside them as
+   02_T3_frame_expert/dinov3_arch/dino_ssl/LICENSE_dinov2_Apache2.0.
+   These modules are used only by the optional on-domain continued-pre-training
+   scripts (t3_dinov2_ssl_pretrain.py, t3_dinov3_ssl_pretrain.py); the submitted
+   inference container does not contain them.
+
+3. nnU-Net v2 ("nnunetv2")
+   Copyright the nnU-Net authors (Division of Medical Image Computing, German
+   Cancer Research Center). Licensed under the Apache License, Version 2.0.
+   The trainer classes in
+
+       01_T1_CT_expert/nnUNetTrainerDA5*.py
+       03_MVAA_UniSeg/trainers/*.py
+
+   subclass and extend nnU-Net v2 trainer classes. No nnU-Net source file is
+   copied into this repository; nnunetv2 is installed as a dependency.
+
+4. UniSeg (Ye et al., MICCAI 2023)
+   The UniSegPrompt module in
+
+       03_MVAA_UniSeg/nets/net_uniseg.py
+       03_MVAA_UniSeg/nets/net_uniseg_plainconv.py
+
+   is a faithful re-implementation of the dynamic task prompt described in the
+   UniSeg paper and implemented in the authors' Prompt_generic_UNet.py; the
+   docstrings cite the specific construction being reproduced. Please cite the
+   UniSeg paper if you use it, and consult the UniSeg repository's own LICENSE.
+
+5. DoDNet (Zhang et al., CVPR 2021)
+   The controller and dynamic segmentation head in
+
+       03_MVAA_UniSeg/nets/net_dodnet.py
+
+   re-implement, from the paper's description, the design in which a controller
+   conditioned on the task encoding generates the weights of the segmentation
+   head. No upstream source file is copied. Please cite the DoDNet paper if you
+   use it, and consult the DoDNet repository's own LICENSE.
+
+6. segmentation_models_pytorch (MIT), and the other runtime dependencies listed
+   in requirements.txt, are used as installed libraries and are not vendored
+   here.
+
+--------------------------------------------------------------------------------
+Not included
+--------------------------------------------------------------------------------
+
+No pre-trained weights, no challenge data, and no ground-truth annotations are
+distributed with this repository. In particular, the DINOv3 backbone weights are
+covered by a separate Meta licence and are not redistributed; the submitted
+inference container loads no DINOv3 weights.
