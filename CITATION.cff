@@ -25,6 +25,20 @@ preferred-citation:
       given-names: Han
     - family-names: Shen
       given-names: Dinggang
-  collection-title: "Proceedings of the 1st MICCAI Workshop on Medical World Models (MWM4MICCAI)"
+  collection-title: "Medical Image Computing and Computer Assisted Intervention -- MICCAI 2026 Workshops and Challenges"
+  publisher:
+    name: "Springer Nature Switzerland"
+  volume: 17268
+  notes: "Lecture Notes in Computer Science (LNCS), vol. 17268"
   year: 2026
-  url: "https://openreview.net/forum?id=k7LkfRfUpR"
+references:
+  - type: conference-paper
+    title: "MVAA-UniSeg: A Query-Conditioned Universal Model with Modality-Specific Experts for Mitral Valve Segmentation"
+    authors:
+      - family-names: Wu
+        given-names: Han
+      - family-names: Shen
+        given-names: Dinggang
+    collection-title: "Proceedings of the 1st MICCAI Workshop on Medical World Models (MWM4MICCAI)"
+    year: 2026
+    url: "https://openreview.net/forum?id=k7LkfRfUpR"

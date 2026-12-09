@@ -190,6 +190,23 @@ separate, more restrictive Meta licence and are **not** redistributed here.
 
 ## Citation
 
+**Proceedings version (LNCS 17268)**
+
+```bibtex
+@InProceedings{WuHan_MVAAUniSeg_MICCAISAT2026,
+        author = { Wu, Han AND Shen, Dinggang},
+        title = { { MVAA-UniSeg: A Query-Conditioned Universal Model with Modality-Specific Experts for Mitral Valve Segmentation } },
+        booktitle = {Medical Image Computing and Computer Assisted Intervention -- MICCAI 2026 Workshops and Challenges},
+        year = {2026},
+        publisher = {Springer Nature Switzerland},
+        volume = {LNCS 17268},
+        month = {pending},
+        page = {pending}
+}
+```
+
+**Workshop version (OpenReview)**
+
 ```bibtex
 @inproceedings{wu2026mvaauniseg,
   title     = {{MVAA-UniSeg}: A Query-Conditioned Universal Model with Modality-Specific
